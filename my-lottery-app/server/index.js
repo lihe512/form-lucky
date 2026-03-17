@@ -1,6 +1,7 @@
 const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
+const path = require("path"); // 添加这一行
 require("dotenv").config();
 
 const app = express();
