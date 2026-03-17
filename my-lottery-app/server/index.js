@@ -9,7 +9,7 @@ app.use(cors()); // 允许前端跨域访问
 app.use(express.json()); // 解析 JSON 请求体
 app.use(express.static(path.join(__dirname, "dist")));
 
-app.get("*", (req, res) => {
+app.get("(.*)", (req, res) => {
   res.sendFile(path.join(__dirname, "dist", "index.html"));
 });
 // 1. 连接数据库
